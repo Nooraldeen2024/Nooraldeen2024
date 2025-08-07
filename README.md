@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hello, I'm Nooraldeen Abdallah Al_Awsaji
 
-<!--
-**Nooraldeen2024/Nooraldeen2024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Bachelor's Degree in Control & Computer Engineering**  
+💻 **Mobile Application Developer (Flutter)**  
+🌍 Based in Riyadh, Saudi Arabia 🇸🇦  
+📧 ngalawsaji@gmail.com  
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/noor-aldeen-al-awsaji)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+- 📱 **Chat App** – Real-time messaging app using Flutter & Firebase.
+- 📰 **News App** – News app using REST API with beautiful UI.
+- ☁️ **Weather App** – Weather forecasting app using open weather APIs.
+- 🤖 **AI Eye Typer** *(Graduation Project)* – An Artificial Intelligence Assistant that enables paralyzed individuals to type using eye movement.
+
+---
+
+## 🛠️ Skills
+
+- Dart & Flutter
+- C++, Python, Java, Oracle
+- Visual Basic (VB), Accounting Systems
+- Git & GitHub
+
+---
+
+## 📫 Let's Connect
+
+Feel free to explore my repositories, give feedback, or reach out!
